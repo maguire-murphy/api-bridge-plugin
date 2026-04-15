@@ -1,0 +1,16 @@
+{
+  "name": "api-scout",
+  "version": "0.1.0",
+  "description": "Read API documentation and generate production-ready, project-specific integration code directly into your codebase.",
+  "author": {
+    "name": "Maguire Murphy"
+  },
+  "keywords": [
+    "api",
+    "openapi",
+    "swagger",
+    "integration",
+    "codegen",
+    "typescript"
+  ]
+}

@@ -1,0 +1,6 @@
+# Internal project planning and agent guide — not for public consumption.
+CLAUDE.md
+api-scout-project-plan.md
+
+# Claude Code local user state (settings.local.json, etc.)
+.claude/
